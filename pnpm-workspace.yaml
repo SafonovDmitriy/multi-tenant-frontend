@@ -1,0 +1,5 @@
+packages:
+  - "apps/*"
+  - "themes/*"
+allowBuilds:
+  esbuild: true

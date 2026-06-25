@@ -1,0 +1,14 @@
+{
+    "name": "multi-tenant-frontend",
+    "private": true,
+    "scripts": {
+        "dev": "pnpm --filter player-shell dev",
+        "build": "pnpm --filter theme-tenant-alpha build && pnpm --filter player-shell build",
+        "lint": "pnpm -r lint",
+        "test": "pnpm -r test",
+        "storybook": "pnpm --filter player-shell storybook"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}
