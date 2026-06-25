@@ -1,0 +1,33 @@
+.page h1 {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-2);
+}
+.page p.subtitle {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-8);
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-6);
+}
+.infoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+.infoLabel { font-size: var(--font-size-sm); color: var(--color-text-secondary); }
+.infoValue { font-size: var(--font-size-sm); font-weight: 500; color: var(--color-text-primary); }
+.quickLinks { display: flex; flex-direction: column; gap: var(--space-2); }
+.quickLink {
+    display: block; padding: var(--space-3); border-radius: var(--radius-md);
+    text-decoration: none; border: 1px solid var(--color-border); transition: all var(--transition-fast);
+}
+.quickLink:hover { border-color: var(--color-primary); }
+.quickLinkTitle { font-size: var(--font-size-sm); font-weight: 600; color: var(--color-primary); margin-bottom: 2px; }
+.quickLinkDesc { font-size: var(--font-size-xs); color: var(--color-text-secondary); }
